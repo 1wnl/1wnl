@@ -1,8 +1,8 @@
-<h1 align="center">Hi, I'm  Don <img src="https://raw.githubusercontent.com/tennydev/tennydev/main/wave.gif" width="30px"></h1>
+<h1 align="center">Hi, I'm  Don <img src="https://raw.githubusercontent.com/1wnl/1wnl/main/wave.gif" width="30px"></h1>
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tennydev/tennydev/main/codinggif.gif" alt="coding gif" width="180px"/>
+  <img src="https://raw.githubusercontent.com/1wnl/1wnl/main/codinggif.gif" alt="coding gif" width="180px"/>
 </p>
 
 <h4 align="center">Find me at</h4>
@@ -21,7 +21,7 @@
 <p style="margin-bottom: 20px;"></p>
 <h4 align="center">Git Stats</h4>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=tennydev&theme=swift&hide_border=true" alt="GitHub Streak" style="display: block; margin: auto;">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=1wnl&theme=swift&hide_border=true" alt="GitHub Streak" style="display: block; margin: auto;">
 </p>
 
 <p>
