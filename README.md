@@ -1,4 +1,4 @@
-<h4 align="center">Find me at</h4>
+<h4 align="center">Contact me at</h4>
 <div id="badges" align="center">
 <a href="https://www.linkedin.com/in/daidungnguyen/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
