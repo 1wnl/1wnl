@@ -11,5 +11,7 @@
 <p style="margin-bottom: 20px;"></p>
 <h4 align="center">Git Stats</h4>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=1wnl&theme=swift&hide_border=true" alt="GitHub Streak" style="display: block; margin: auto;">
-</p>
+      <a href="https://git.io/streak-stats">
+        <img src="https://streak-stats.demolab.com?user=1wnl&theme=dark&border_radius=1.5" alt="GitHub Streak" />
+      </a>
+    </p>
