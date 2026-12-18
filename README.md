@@ -10,5 +10,5 @@
 
 <h3 align="center">Git Stats</h4>
    <p align="center">
-      <img src="https://streak-stats.demolab.com?user=1wn&theme=dark&border_radius=1.5" alt="GitHub Streak" />
+      <img src="https://streak-stats.demolab.com?user=1wnl&theme=dark&border_radius=1.5" alt="GitHub Streak" />
     </p>
